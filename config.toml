@@ -1,30 +1,24 @@
 baseURL = 'https://mabster.net/'
-languageCode = 'en-au'
+locale = 'en-au'
 title = 'Mabster.NET'
-theme = 'hugo-coder'
+theme = 'mabster'
 
 [params]
 author = "Matt Hamilton"
 description = "Matt Hamilton's home on the web."
 images = ["https://mabster.net/images/thumbnail.png"]
 keywords = "blog,developer,personal"
-info = [".NET Developer, Comic Collector, Nutcase"]
+info = ".NET Developer, Comic Collector, Nutcase"
 avatarURL = "https://avatars.githubusercontent.com/u/1276525?v=4"
-colorScheme = 'dark'
-dateFormat = '02 Jan 2006'
-customCSS = ['custom.css']
-touchicon = '/images/favicon-32x32.png'
-gitRepo = "https://github.com/mabster/mabster.github.io"
-gitBranch = "main"
+
+[params.git]
+repo = "https://github.com/mabster/mabster.github.io"
+branch = "main"
+icon = "fa fa-github"
+text = "View on GitHub"
 
 [markup.goldmark.renderer]
 unsafe = true
-
-[taxonomies]
-category = "categories"
-series = "series"
-tag = "tags"
-author = "authors"
 
 [[menu.main]]
 name = "Posts"
@@ -33,43 +27,43 @@ url = "posts/"
 
 [[params.social]]
 name = 'GitHub'
-icon = 'fa fa-2x fa-github'
+icon = 'fa fa-github'
 weight = 3
 url = 'https://github.com/mabster'
 
 [[params.social]]
 rel = 'me'
 name = 'Mastodon'
-icon = 'fa fa-2x fa-brands fa-mastodon'
+icon = 'fa fa-brands fa-mastodon'
 weight = 3
 url = 'https://mastodon.social/@mabster'
 
 [[params.social]]
 name = 'Bluesky'
-icon = 'fa fa-2x fa-brands fa-bluesky'
+icon = 'fa fa-brands fa-bluesky'
 weight = 3
 url = 'https://bsky.app/profile/mabster.net'
 
 [[params.social]]
 name = 'Stack Overflow'
-icon = 'fa fa-2x fa-stack-overflow'
+icon = 'fa fa-stack-overflow'
 weight = 3
 url = 'https://stackoverflow.com/users/615/matt-hamilton'
 
 [[params.social]]
 name = 'Facebook'
-icon = 'fa fa-2x fa-facebook'
+icon = 'fa fa-facebook'
 weight = 3
 url = 'https://facebook.com/mabster'
 
 [[params.social]]
 name = 'LinkedIn'
-icon = 'fa fa-2x fa-linkedin'
+icon = 'fa fa-linkedin'
 weight = 3
 url = 'https://www.linkedin.com/in/matt-hamilton-au'
 
 [[params.social]]
 name = 'Blog Feed'
-icon = 'fa fa-2x fa-rss'
+icon = 'fa fa-rss'
 weight = 3
 url = '/index.xml'

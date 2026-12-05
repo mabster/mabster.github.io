@@ -1,0 +1,23 @@
+#hero {
+    place-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    img {
+        max-width: 160px;
+        border-radius: 50%;
+    }
+
+    h1 {
+        font-size: var(--fs-700);
+        font-weight: 600;
+    }
+
+    p {
+        color: var(--cl-primary);
+        font-size: var(--fs-500);
+    }
+}

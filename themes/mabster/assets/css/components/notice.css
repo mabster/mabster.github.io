@@ -1,0 +1,61 @@
+.notice {
+  border-radius: 0.2rem;
+  position: relative;
+  margin: 2rem 0;
+  padding: 0;
+  overflow: auto;
+
+  /* base color - overridden later */
+  --hsl: 262 47 20;
+  
+  --cl-note: hsl(var(--hsl));
+  --cl-note-body: hsl(var(--hsl) / 0.4);
+
+  background-color: var(--cl-note-body);
+
+  .notice-title {
+    color: #ccc;
+    background-color: var(--cl-note);
+
+    position: relative;
+    font-weight: 700;
+    margin: 0 ;
+    padding: 0.2rem 1rem;
+
+    .fa {
+      margin-inline-end: 0.5rem;
+    }
+  }
+
+  .notice-content {
+    margin: 1rem;
+  }
+}
+
+.notice.note {
+  --hsl: 262 47 20;
+}
+
+.notice.tip {
+  --hsl: 174 100 20;
+}
+
+.notice.example {
+  --hsl: 162 47 20;
+}
+
+.notice.question {
+  --hsl: 88 50 20;
+}
+
+.notice.info {
+  --hsl: 210 100 20;
+}
+
+.notice.warning {
+  --hsl: 39 100 20;
+}
+
+.notice.error {
+  --hsl: 348 100 20;
+}

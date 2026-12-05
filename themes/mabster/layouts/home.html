@@ -1,0 +1,36 @@
+{{ define "main" }}
+  <div id="hero">
+    <img src="{{ site.Params.avatarURL }}" alt="Avatar" />
+    <h1>{{ site.Params.author }}</h1>
+    <p>{{ site.Params.info }}</p>
+  </div>
+
+  {{ .Content }}
+
+  {{ with site.Params.social }}
+    <ul class="social-links">
+      {{ range . }}
+        <li><a href="{{ .url }}" target="_blank" title="{{ .name }}"><i class="fa {{ .icon }}"></i></a></li>
+      {{ end }}
+    </ul>
+  {{ end }}
+
+  {{ with where site.RegularPages "Type" "posts" | first 3 }}
+      {{ range . }}
+        <section>
+          <div>
+            <h2 class="title" style="view-transition-name: post-title-{{ .File.ContentBaseName }};">
+              <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+            </h2>
+            <time datetime='{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}' style="view-transition-name: post-date-{{ .File.ContentBaseName }}">{{ .Date | time.Format ":date_long" }}</time>
+
+            <div style="view-transition-name: post-summary-{{ .File.ContentBaseName }};">
+              {{ .Summary }}
+            </div>
+          </div>
+        </section>
+      {{ end }}
+      <p style="text-align: right;"><a href="/posts/">View all posts &rarr;</a></p>
+  {{ end }}
+
+{{ end }}

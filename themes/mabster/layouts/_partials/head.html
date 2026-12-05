@@ -1,0 +1,22 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
+<link rel="icon" type="image/png" sizes="any"   href='{{ "images/favicon-32x32.png" | relURL }}'>
+<link rel="icon" type="image/png" sizes="16x16" href='{{ "images/favicon-16x16.png" | relURL }}'>
+
+<script>
+  (function () {
+    const saved = localStorage.getItem('color-scheme');
+    if (saved === 'light' || saved === 'dark') {
+      document.documentElement.style.colorScheme = saved;
+    }
+  })();
+</script>
+
+{{ partial "schema.html" . }}
+{{ template "_internal/twitter_cards.html" . }}
+{{ template "_internal/opengraph.html" . }}
+
+{{ partialCached "head/css.html" . }}
+{{ partialCached "head/js.html" . }}
+<script src="https://kit.fontawesome.com/90b14ab1c9.js" crossorigin="anonymous"></script>

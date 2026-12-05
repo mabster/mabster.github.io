@@ -1,0 +1,19 @@
+ul.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: var(--fs-700);
+    list-style: none;
+    margin-block: 0.5rem;
+    padding: 0;
+
+    a { 
+        color: var(--cl-text);
+    }
+
+    a:hover,
+    a:focus {
+    color: var(--cl-primary);
+    }
+}

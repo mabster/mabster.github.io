@@ -1,0 +1,30 @@
+{{ define "main" }}
+    <h1 class="title" style="view-transition-name: post-title-{{ .File.ContentBaseName }};">{{ .Title }}</h1>
+
+    {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
+    {{ $dateHuman := .Date | time.Format ":date_long" }}
+    <time datetime="{{ $dateMachine }}" style="view-transition-name: post-date-{{ .File.ContentBaseName }}">{{ $dateHuman }}</time>
+    <div class="post-metadata">
+        <div class="post-tags">
+            <i class="fa {{ .Site.Params.git.icon | default "fa-git" }}"></i>
+            <a href='{{ .Site.Params.git.repo }}/tree/{{ .Site.Params.git.branch | default "main" }}/content/{{ path.Clean .File.Path }}'>{{ .Site.Params.git.Text }}</a>
+        </div>
+        
+        {{ with .GetTerms "tags" }}
+            <div class="post-tags">
+                <li class="fa fa-tag"></li>
+                <ul>
+                    {{- range . }}
+                    <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+                    {{- end }}
+                </ul>
+            </div>
+        {{ end }}
+    </div>
+
+    <div style="view-transition-name: post-summary-{{ .File.ContentBaseName }};">
+        {{ .Summary }}
+    </div>
+
+    {{ .ContentWithoutSummary }}
+{{ end }}
