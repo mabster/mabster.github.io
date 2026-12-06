@@ -69,6 +69,8 @@ h4,
 h5,
 h6,
 p,
+ul,
+ol,
 figure {
   margin: 0;
 }
@@ -86,10 +88,6 @@ h1 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    
-    a {
-      /* color: var(--cl-primary); */
-    }
   }
 }
 
@@ -165,24 +163,8 @@ img.full-width {
   width: 1px;
 }
 
-.call-to-action {
-  padding: 1rem;
-  background: hsl(0 0% 100% / 0.15);
-}
-
-.wrapper {
-  width: calc(100% - 3rem);
-  max-width: 900px;
-  margin-inline: auto;
-}
-
 .flow > * + * {
   margin-top: var(--flow-spacing, 1em);
-}
-
-.even-columns {
-  display: flex;
-  gap: 1rem;
 }
 
 a {
