@@ -23,7 +23,7 @@ unsafe = true
 [[menu.main]]
 name = "Posts"
 weight = 1
-url = "posts/"
+url = "/posts"
 
 [[params.social]]
 name = 'GitHub'
