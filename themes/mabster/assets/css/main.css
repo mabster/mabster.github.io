@@ -36,9 +36,10 @@
     navigation: auto;
 }
 
-/* ::view-transition-group(*) {
-    animation-duration: 5s;
-} */
+::view-transition-group(*) {
+  animation-duration: 0.25s;
+  animation-timing-function: ease-in-out;
+}
 
 html {
   color-scheme: var(--color-scheme);
@@ -170,7 +171,7 @@ img.full-width {
 a {
   color: var(--cl-accent);
   text-decoration: none;
-     transition: all .25s ease-in
+  transition: all .25s ease-in
 }
 
 

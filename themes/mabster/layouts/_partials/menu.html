@@ -10,13 +10,22 @@ Renders a menu for the given menu ID.
 {{- $page := .page }}
 {{- $menuID := .menuID }}
 
-{{- with index site.Menus $menuID }}
-  <nav>
-    <ul>
-      {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
-    </ul>
-  </nav>
-{{- end }}
+<div id="site-menu">
+  {{- if not (isset site.Menus $menuID) }}
+    {{- errorf "Menu with ID %q not found" $menuID }}
+  {{- end }}
+
+  {{- with index site.Menus $menuID }}
+    <nav>
+      <ul>
+        {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
+      </ul>
+    </nav>
+  {{- end }}
+  
+  <button onclick="toggleColorScheme()" title="Toggle Theme" id="theme-toggle"><i class="fa fa-adjust"></i></button>
+</div>
+
 
 {{- define "_partials/inline/menu/walk.html" }}
   {{- $page := .page }}
@@ -48,6 +57,5 @@ Renders a menu for the given menu ID.
       {{- end }}
     </li>
 
-    <li><a href="#" onclick="toggleColorScheme()" title="Toggle Theme" id="theme-toggle"><i class="fa fa-adjust"></i></a></li>
   {{- end }}
 {{- end }}
