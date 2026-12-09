@@ -28,42 +28,30 @@ url = "/posts"
 [[params.social]]
 name = 'GitHub'
 icon = 'fa fa-github'
-weight = 3
 url = 'https://github.com/mabster'
 
 [[params.social]]
 rel = 'me'
 name = 'Mastodon'
 icon = 'fa fa-brands fa-mastodon'
-weight = 3
 url = 'https://mastodon.social/@mabster'
 
 [[params.social]]
 name = 'Bluesky'
 icon = 'fa fa-brands fa-bluesky'
-weight = 3
 url = 'https://bsky.app/profile/mabster.net'
 
 [[params.social]]
 name = 'Stack Overflow'
 icon = 'fa fa-stack-overflow'
-weight = 3
 url = 'https://stackoverflow.com/users/615/matt-hamilton'
 
 [[params.social]]
 name = 'Facebook'
 icon = 'fa fa-facebook'
-weight = 3
 url = 'https://facebook.com/mabster'
 
 [[params.social]]
 name = 'LinkedIn'
 icon = 'fa fa-linkedin'
-weight = 3
 url = 'https://www.linkedin.com/in/matt-hamilton-au'
-
-[[params.social]]
-name = 'Blog Feed'
-icon = 'fa fa-rss'
-weight = 3
-url = '/index.xml'

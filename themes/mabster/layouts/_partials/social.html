@@ -1,0 +1,8 @@
+{{ with site.Params.social }}
+    <ul class="social-links">
+        {{ range . }}
+            <li><a href="{{ .url }}" target="_blank" title="{{ .name }}"><i class="fa {{ .icon }}"></i></a></li>
+        {{ end }}
+        <!-- <li><a style="view-transition-name: feed-link;" href="/index.xml" target="_blank" title="Feed"><i class="fa fa-rss"></i></a></li> -->
+    </ul>
+{{ end }}

@@ -4,16 +4,10 @@
     <h1>{{ site.Params.author }}</h1>
     <p>{{ site.Params.info }}</p>
   </div>
+  
+  {{ partial "social.html" }}
 
   {{ .Content }}
-
-  {{ with site.Params.social }}
-    <ul class="social-links">
-      {{ range . }}
-        <li><a href="{{ .url }}" target="_blank" title="{{ .name }}"><i class="fa {{ .icon }}"></i></a></li>
-      {{ end }}
-    </ul>
-  {{ end }}
 
   {{ with where site.RegularPages "Type" "posts" | first 3 }}
       {{ range . }}

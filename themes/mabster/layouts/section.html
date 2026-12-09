@@ -1,5 +1,6 @@
 {{ define "main" }}
-  <h1><span>{{ .Title }}&nbsp;</span><a href="/index.xml" aria-label="Blog Feed"><i class="fa fa-rss"></i>&ZeroWidthSpace;</a></h1>
+  <h1><span>{{ .Title }}</h1>
+  <!-- <h1><span>{{ .Title }}&nbsp;</span><a style="view-transition-name: feed-link;" href="/index.xml" aria-label="Blog Feed"><i class="fa fa-rss"></i>&ZeroWidthSpace;</a></h1> -->
   {{ .Content }} 
   {{ range .Pages }}
     <section>
