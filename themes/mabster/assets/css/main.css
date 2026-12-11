@@ -198,6 +198,20 @@ time {
   font-size: var(--fs-300);
   font-weight: 600;
   color: hsl(from var(--cl-text) h s l / 50%);
+  
+  >* {
+    animation: fadeIn 0.5s ease-in-out backwards;
+    animation-delay: calc(sibling-index() * 0.25s);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 .post-tags {
